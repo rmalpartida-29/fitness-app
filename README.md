@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# Fitness Tracker App 🏋️‍♂️
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil integral desarrollada con **React Native** y **Expo** para el seguimiento y registro de entrenamientos de fuerza, hipertrofia y progreso físico. Diseñada con un enfoque "Offline-First" utilizando Context API para una experiencia rápida y sin fricciones.
 
-## Get started
+## 🚀 Características Principales
 
-1. Install dependencies
+1. **Dashboard Central**: Resumen en tiempo real de los días sin entrenar, entrenamientos de la semana y accesos rápidos.
+2. **Entrenamiento Activo**: 
+   - Calculadora automática de volumen total (Series × Repeticiones × Peso).
+   - Uso de plantillas rápidas (Torso, Pierna, Push, Pull, Full Body) para precargar rutinas.
+3. **Historial de Entrenamientos**: Bitácora automática de todas tus sesiones con desglose detallado de los levantamientos.
+4. **Temporizador de Descanso**: Cronómetro visual inmersivo con atajos de suma rápida (+30s, +1m) y preajustes.
+5. **Biblioteca de Ejercicios**: Enciclopedia categorizada por grupos musculares con técnica y beneficios.
+6. **Módulo de Progreso**: Registro de peso corporal, medidas (cintura, pecho) y soporte nativo para subir fotos de evidencia desde la galería del dispositivo, visualizado en un gráfico de evolución dinámico.
 
+## 🛠️ Tecnologías Utilizadas
+
+- **Framework**: [React Native](https://reactnative.dev/)
+- **SDK & Herramientas**: [Expo](https://expo.dev/) (SDK 54)
+- **Navegación**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Gestión de Estado**: React Context API
+- **Módulos Nativos**: `expo-image-picker`
+
+## 📱 Cómo ejecutar el proyecto localmente
+
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/TuUsuario/fitness-app.git
+   cd fitness-app
+   ```
+
+2. Instala las dependencias:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. Inicia el servidor de desarrollo de Expo:
    ```bash
-   npx expo start
+   npm run start
    ```
 
-In the output, you'll find options to open the app in a
+4. Opciones para visualizar la app:
+   - Presiona `a` para abrir en un Emulador de Android.
+   - Presiona `i` para abrir en el Simulador de iOS.
+   - Escanea el código QR con la app **Expo Go** (disponible en iOS y Android) desde tu dispositivo físico.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🖼️ Capturas de Pantalla
+*(Puedes añadir capturas de pantalla de la app aquí en el futuro)*
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+Desarrollado como MVP / Proyecto de Portafolio.
